@@ -1,0 +1,281 @@
+/* ------------------------------ */
+/* GLOBAL STYLES */
+/* ------------------------------ */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #000;
+    color: white;
+    line-height: 1.6;
+}
+
+a {
+    text-decoration: none;
+    color: white;
+}
+
+button {
+    background: #00aaff;
+    border: none;
+    padding: 10px 18px;
+    border-radius: 6px;
+    color: white;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+button:hover {
+    background: #0088cc;
+}
+
+/* ------------------------------ */
+/* NAVIGATION BAR */
+/* ------------------------------ */
+
+.navbar {
+    background: #111;
+    padding: 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.nav-left img {
+    width: 80px;
+}
+
+.nav-right {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.profile-icon {
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    cursor: pointer;
+}
+
+/* Search bar */
+.search-box {
+    padding: 8px;
+    width: 250px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+/* ------------------------------ */
+/* MAIN CONTENT */
+/* ------------------------------ */
+
+.container {
+    width: 90%;
+    margin: auto;
+    padding-top: 20px;
+}
+
+.center {
+    text-align: center;
+}
+
+/* Info Boxes */
+.info-box {
+    background: #f8f8f8;
+    color: black;
+    padding: 15px;
+    border-radius: 12px;
+    margin: 15px 0;
+    width: 75%;
+    margin-left: auto;
+    margin-right: auto;
+    }
+
+    .info-box ol {
+    margin-left: 20px;    /* Moves numbers inside */
+    padding-left: 20px;   /* Space for numbers */
+    list-style-position: inside; /* Keep numbers inside the box */
+     }
+
+
+
+/* Homepage counters */
+.counter-box {
+    padding: 12px;
+    border-radius: 15px;
+    color: white;
+    text-align: center;
+    margin: 10px;
+}
+
+.red-box { background: red; }
+.blue-box { background: blue; }
+.pink-box { background: hotpink; }
+
+/* ------------------------------ */
+/* UPLOAD BOX */
+/* ------------------------------ */
+
+.upload-box {
+    background: #fff;
+    padding: 20px;
+    border-radius: 12px;
+    width: 60%;
+    color: black;
+    margin: 20px auto;
+}
+
+.upload-btn {
+    display: inline-block;
+    background: #00aaff;
+    padding: 10px 18px;
+    color: white;
+    border-radius: 6px;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+.upload-btn:hover {
+    background: #0088cc;
+}
+
+/* Folder name display */
+.folder-name {
+    margin-top: 15px;
+    background: #eee;
+    padding: 10px;
+    border-radius: 8px;
+}
+
+/* ------------------------------ */
+/* FOOTER */
+/* ------------------------------ */
+
+.footer {
+    width: 100%;
+    background: #eeeeee;
+    padding: 25px 0;
+    margin-top: 40px;
+    color: black;
+    text-align: center;
+}
+
+.footer a {
+    color: #000;
+    font-weight: bold;
+}
+
+/* ------------------------------ */
+/* PROFILE PAGE */
+/* ------------------------------ */
+
+.profile-box {
+    width: 90%;
+    max-width: 600px;
+    margin: 40px auto;
+    background: #fff;
+    padding: 20px;
+    border-radius: 15px;
+    color: black;
+}
+
+.profile-header img {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    border: 3px solid #007bff;
+}
+
+.profile-header p input {
+    padding: 7px;
+    width: 70%;
+    margin-left: 10px;
+    border-radius: 6px;
+    border: 1px solid gray;
+}
+
+.section h3 {
+    color: #007bff;
+}
+
+/* ------------------------------ */
+/* TABLE (For Browser Page) */
+/* ------------------------------ */
+
+table {
+    width: 80%;
+    margin: auto;
+    margin-top: 20px;
+    border-collapse: collapse;
+    background: white;
+    color: black;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+table th, table td {
+    padding: 12px;
+    border: 1px solid #ccc;
+}
+
+table th {
+    background: #00aaff;
+    color: white;
+}
+
+
+
+/* Light box link fix */
+.light-box a {
+    color: black !important;
+    font-weight: bold;
+}
+
+
+/* Spacing between input fields in Customer Profile */
+.profile-box input {
+    width: 95%;
+    padding: 10px;
+    margin: 8px 0;   /* <-- space above & below */
+    border: 1px solid #ccc;
+    border-radius: 6px;
+}
+
+.ai-review-box {
+    width: 90%;
+    max-width: 400px;
+    background: #ffffff;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 0 15px rgba(0,0,0,0.1);
+    margin: 20px auto;
+    font-family: Arial, sans-serif;
+    text-align: center;
+}
+
+.ai-review-box h3 {
+    color: #007bff;
+    margin-bottom: 10px;
+}
+
+.ai-review-box button {
+    background: #007bff;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+.ai-review-box button:hover {
+    background: #005fcc;
+}
+
+
